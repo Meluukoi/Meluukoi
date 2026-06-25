@@ -76,5 +76,5 @@ Nessus Essentials.
 
 - LinkedIn: *([removed LinkedIn identifier])*
 - Email: *(281031940+Meluukoi@users.noreply.github.com)*
-- Resume: *()*
+- Resume: *([removed local file path])*
 
