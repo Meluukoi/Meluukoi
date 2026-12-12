@@ -61,7 +61,6 @@ For additional security work, see [Splunk Threat Hunting](https://github.com/Mel
 ## Contact
 
 - **GitHub:** [github.com/Meluukoi](https://github.com/Meluukoi)
-- **Email:** [281031940+Meluukoi@users.noreply.github.com](mailto:281031940+Meluukoi@users.noreply.github.com)
 
 *Resume and LinkedIn links can be added once their final public destinations are confirmed.*
 
