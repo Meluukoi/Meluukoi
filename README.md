@@ -16,8 +16,7 @@ These are personal labs and portfolio applications, alongside a team hackathon p
 
 | Project | What it demonstrates |
 | --- | --- |
-| [JobPilot Aurora](https://github.com/Meluukoi/JobPilot-Aurora) | Python and Streamlit job-discovery and application-tracking platform with SQLite workflows, rule-based matching, automated tests, and a separate fictional portfolio demo. |
-| [Case Pulse — team hackathon](https://github.com/Ashindustry007/Case-Pulse) | AI-assisted legal case-workflow prototype developed with a team. I participated in workflow discussions, local testing, troubleshooting, and usability feedback. |
+| Case Pulse — team hackathon | AI-assisted legal case-workflow prototype developed with a team. I participated in workflow discussions, local testing, troubleshooting, and usability feedback. |
 
 ### Security operations & investigations
 
@@ -33,6 +32,7 @@ These are personal labs and portfolio applications, alongside a team hackathon p
 | Project | What it demonstrates |
 | --- | --- |
 | [Active Directory Security Monitoring](https://github.com/Meluukoi/active-directory-security-monitoring) | Monitoring Windows account, group, and security events. |
+| [PKI Certificate Management Lab](https://github.com/Meluukoi/pki-certificate-management-lab) | Active Directory Certificate Services, certificate enrollment, trust chains, revocation, certificate templates, IIS HTTPS, renewal, and OpenSSL validation. |
 | [Azure Entra ID Security Lab](https://github.com/Meluukoi/azure-entra-id-security-lab) | User and group administration, sign-in/audit-log review, and exploration of identity-security controls. |
 | [Azure Sentinel SIEM Lab](https://github.com/Meluukoi/azure-sentinel-siem-lab) | Introductory Microsoft Sentinel workspace setup and platform exploration. |
 
@@ -61,6 +61,3 @@ For additional security work, see [Splunk Threat Hunting](https://github.com/Mel
 ## Contact
 
 - **GitHub:** [github.com/Meluukoi](https://github.com/Meluukoi)
-
-*Resume and LinkedIn links can be added once their final public destinations are confirmed.*
-
